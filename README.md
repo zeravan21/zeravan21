@@ -113,7 +113,9 @@ Preference for headless CMS implementations due to flexibility and custom logic 
 
 ## 📞 Professional Links
 
+i prefer being emailed at 
 
+zeravankhalil24@gmail.com
 
 ---
 
