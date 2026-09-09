@@ -1,7 +1,7 @@
 # 👤 Zerevan Khalil
 
 > **Computer Science Student** @ University of Zakho, Iraq  
-> 🎵 Music Producer | 💻 Developer | 🎨 Designer | 🚀 DevOps Specialist
+> 🎵 Music Producer | 💻 Developer | 🎨 Designer 
 
 ---
 
