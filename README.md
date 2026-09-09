@@ -30,16 +30,13 @@ Computer science student with focus on clean, scalable, and maintainable code. I
 
 | Language | Level | Notes |
 |----------|-------|-------|
-| C++ | Advanced | Strong fundamentals |
+| C++ | intermediate | Strong fundamentals |
 | JavaScript/TypeScript | Advanced | Primary development language |
-| Node.js | Advanced | Backend systems |
+| Node.js/express, | Advanced | Backend systems |
 | Dart | Advanced | Flutter development |
 | HTML/CSS | Advanced | Frontend markup & styling |
 | Python | Intermediate | General purpose use |
-| PHP | Intermediate | Web backend |
 | Golang | Intermediate | 2 production projects |
-| C# | Beginner | Foundational knowledge |
-| Assembly | Beginner | Low-level programming concepts |
 
 ---
 
@@ -48,12 +45,10 @@ Computer science student with focus on clean, scalable, and maintainable code. I
 | Database | Experience | Status |
 |----------|------------|--------|
 | MySQL | Production use | Active |
-| PostgreSQL | Planned | Migration in progress |
+| PostgreSQL | Production use | active |
 | MongoDB | Production use | NoSQL implementation |
 
 ---
-
-## 📐 Software Engineering & Architecture
 
 ### 🏗️ Architecture & Code Standards
 - MVC Architecture - Primary design pattern across all projects
@@ -118,9 +113,7 @@ Preference for headless CMS implementations due to flexibility and custom logic 
 
 ## 📞 Professional Links
 
-- 💼 [LinkedIn](https://linkedin.com/in/yourprofile)
-- 🔗 [GitHub](https://github.com/yourprofile)
-- 🌐 [Portfolio](https://yourportfolio.com)
+
 
 ---
 
