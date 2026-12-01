@@ -86,7 +86,6 @@ Git                   GitHub Actions
 
 ### Backend
 - Node.js/Express
-- Laravel
 - Go
 
 ### Mobile
